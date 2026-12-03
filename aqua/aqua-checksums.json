@@ -1,13 +1,13 @@
 {
   "checksums": [
     {
-      "id": "github_release/github.com/FiloSottile/age/v1.3.2/age-v1.3.2-darwin-arm64.tar.gz",
-      "checksum": "E2020B073C44F692685A24D6ABC378817EB81FFAAF49FD0531EF8565F767F2F5",
+      "id": "github_release/github.com/FiloSottile/age/v1.4.0/age-v1.4.0-darwin-arm64.tar.gz",
+      "checksum": "4DF1E454AC5385DA12332DF159E74C1C834CD59AAC80DC084D0DCAC3A9CE4876",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/FiloSottile/age/v1.3.2/age-v1.3.2-linux-amd64.tar.gz",
-      "checksum": "CBE24006683F8EB669266162894B9A522A1AF52F2665FBC63A4BB032ED26AC10",
+      "id": "github_release/github.com/FiloSottile/age/v1.4.0/age-v1.4.0-linux-amd64.tar.gz",
+      "checksum": "63D2F666EFD5456EFF86C956449ECB322F2B6EB6C5A5AF4714EBB318650867CD",
       "algorithm": "sha256"
     },
     {
