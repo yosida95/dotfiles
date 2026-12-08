@@ -60,3 +60,9 @@ fi
 if (($+commands[uv])); then
   export UV_PYTHON_DOWNLOADS="manual"
 fi
+
+if (($+commands[terraform])); then
+  # HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems
+  # https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+  export TF_CLI_ARGS_init="-lockfile=readonly"
+fi
